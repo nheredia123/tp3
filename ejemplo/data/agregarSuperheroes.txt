@@ -1,0 +1,15 @@
+[
+  {
+    "id": 2,
+    "nombreSuperheroe": "Batman",
+    "nombreReal": "Bruce Wayne",
+    "nombreSociedad": "Gotham",
+    "edad": 35,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Mortalidad",
+    "poder": "Dinero y tecnología",
+    "habilidadEspecial": "Detective",
+    "aliado": "Robin",
+    "enemigo": "Joker"
+  }
+]

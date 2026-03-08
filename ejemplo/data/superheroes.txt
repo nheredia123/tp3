@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "nombreSuperheroe": "Spider-Man",
+    "nombreReal": "Peter Parker",
+    "nombreSociedad": "Mundial",
+    "edad": 25,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Ethyl Chloride",
+    "poder": "Arácnido",
+    "habilidadEspecial": "Sentido arácnido",
+    "aliado": "Iron Man",
+    "enemigo": "Green Goblin"
+  }
+]
